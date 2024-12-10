@@ -1,5 +1,3 @@
-# SimpleTerrain for Godot 4
-
 SimpleTerrain is a Godot 4 addon which provides a SimpleTerrain node as well as editor features to modify the terrain.
 
 See how it was created and better understand the functionality and structure here:
