@@ -22,5 +22,3 @@ See how it was created and better understand the functionality and structure her
 ## Usage
 
 After installation, add a SimpleTerrain node to your scene. You can set the heightmap texture and edit via the terrain brush toolbar.  See [usage](Usage) for full details.
-
-<img width="1736" alt="image" src="https://github.com/user-attachments/assets/1047ab4b-2ede-4823-9797-b310c915cdd3">
