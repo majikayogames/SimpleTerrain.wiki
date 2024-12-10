@@ -1,5 +1,3 @@
-# Usage
-
 ## Toolbar
 TBD
 
